@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Walli · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Walli Miller (Financially Thriving) by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Walli">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @financially_thriving by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Walli · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Walli Miller</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> - Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @financially_thriving IG (5.7K) ────────────────────┐
+├── 10+ podcast guest appearances (back-catalog) ──────┤
+├── Yahoo Finance feature + press surface area ────────┤
+├── Facebook page @financiallythriving ────────────────┤
+└── Cold ads (Phase 4) - Meta + YouTube ───────────────┘
+                              ↓
+                    LINKTREE / BIO ROUTER
+                              ↓
+              ┌──── FIRE READINESS SCORECARD ────────┐
+              │     (ScoreApp / Typeform · 8q · 4 min)│
+              │     Captures email + segments        │
+              └────────────────────┬─────────────────┘
+                                   ↓
+                          ┌────────┴────────┐
+                          ↓                 ↓
+                  Score 71-100         Score 0-70
+                  (1:1-ready)          (Bootcamp / Cohort pool)
+                          ↓                 ↓
+                  CALENDLY CLARITY     8-TOUCH SEGMENTED NURTURE
+                  CALL (existing)      (Welcome flow, 10 days)
+                          ↓                 ↓
+                  12-MONTH 1:1 APPLY   ┌────┴────┐
+                  ($5K-$15K, existing) ↓         ↓
+                                  $37 BOOTCAMP   RETIRE EARLY COHORT
+                                  (existing,     ($1,500-$2,500 / seat)
+                                   surfaced on   (NEW · 8-12 weeks)
+                                   homepage)            ↓
+                                                COHORT GRADUATE NURTURE
+                                                       ↓
+                                              QUALIFIED 1:1 APPLICANT
+                                              (3-6 months downstream)
+                                                       ↓
+                                                12-MONTH 1:1
+                                              (existing high-ticket)
+
+PARALLEL TRACK
+PODCAST APPEARANCES → &quot;AS HEARD ON&quot; landing page → SCORECARD
+                      → 6-episode &quot;Walli's FIRE Story&quot; YouTube playlist
+                      → re-edited cuts route to scorecard at minute 2
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Homepage VSL hero asset</td>
+<td>1</td>
+<td>AG1 + Walli</td>
+<td>Wistia + Riverside</td>
+</tr>
+<tr>
+<td>Homepage rebuild (VSL + bootcamp prominence)</td>
+<td>1</td>
+<td>AG1</td>
+<td>WordPress / Liquid theme + custom CSS</td>
+</tr>
+<tr>
+<td>Stripe + payment + bootcamp upsell auto-trigger</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + MailerLite</td>
+</tr>
+<tr>
+<td>Pixel + GA4 + retargeting tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>FIRE Readiness Scorecard quiz</td>
+<td>2</td>
+<td>AG1</td>
+<td>ScoreApp or Typeform</td>
+</tr>
+<tr>
+<td>8-touch nurture sequence</td>
+<td>2</td>
+<td>AG1</td>
+<td>MailerLite (existing) or ConvertKit migration</td>
+</tr>
+<tr>
+<td>Bio link router</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>Retire Early Cohort landing page</td>
+<td>2</td>
+<td>AG1</td>
+<td>WordPress + Stripe + Calendly cohort form</td>
+</tr>
+<tr>
+<td>Cohort community space</td>
+<td>2</td>
+<td>AG1</td>
+<td>Skool or Slack</td>
+</tr>
+<tr>
+<td>Photoshoot + B-roll</td>
+<td>3</td>
+<td>AG1 + photographer</td>
+<td>NYC studio + Bronx location</td>
+</tr>
+<tr>
+<td>Hook bank + content calendar</td>
+<td>3</td>
+<td>AG1 + Walli</td>
+<td>Notion + Frame.io</td>
+</tr>
+<tr>
+<td>Podcast catalog landing page + YouTube playlist</td>
+<td>3</td>
+<td>AG1 + Walli</td>
+<td>Riverside + Final Cut + WordPress</td>
+</tr>
+<tr>
+<td>Meta + YouTube ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + Google Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + Google + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + audience builder</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>CMS / Course host:</strong> Kajabi (preferred for cohort + bootcamp consolidation) or Teachable. Or keep WordPress front-end + Kajabi for hosted modules.</li>
+<li><strong>Landing pages:</strong> WordPress (control, current host) or Webflow if Walli wants to migrate</li>
+<li><strong>Email:</strong> MailerLite (current) or ConvertKit (preferred for creator audiences) - migration optional</li>
+<li><strong>Quiz / Scorecard:</strong> ScoreApp (preferred for scoring + segmentation) or Typeform</li>
+<li><strong>Payment:</strong> Stripe (bootcamp + cohort) + Whop optional for cohort recurring</li>
+<li><strong>Video host:</strong> Wistia (homepage VSL) + YouTube (long-form podcast cuts) + Loom (1:1 personal video reviews)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> Kajabi-native or HubSpot Free</li>
+<li><strong>Community / Cohort space:</strong> Skool (preferred - low overhead) or Slack</li>
+<li><strong>Scheduling:</strong> Calendly (current) or Cal.com - keep Calendly for clarity calls</li>
+<li><strong>Project / build:</strong> Notion (handover-friendly) + Linear (engineering)</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Scorecard -&gt; Email - ScoreApp triggers MailerLite on quiz completion with score tag</li>
+<li>Email -&gt; Bootcamp - MailerLite triggers Stripe checkout on click; Stripe webhook fires Kajabi enrolment</li>
+<li>Bootcamp receipt -&gt; Cohort upsell - thank-you page features cohort waitlist + scorecard re-take CTA</li>
+<li>Cohort -&gt; 1:1 application - cohort week 8 routes graduates to 1:1 Calendly clarity call with priority slot</li>
+<li>Podcast appearances -&gt; Scorecard - host CTAs read on air route to financiallythriving.com/scorecard (clean redirect)</li>
+<li>All events -&gt; GA4 + Meta Pixel via GTM - captures full funnel attribution</li>
+<li>Calendly -&gt; Pre-call sequence - clarity call booking triggers 3-touch pre-call nurture</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Walli:</strong> filming (homepage VSL + photoshoot day), weekly group call on cohort, 1:1 calls, top-line decisions on copy + brand</li>
+<li><strong>AG1 (Andrei):</strong> everything else - homepage rebuild, scorecard build, cohort landing page, email writing, automation setup, content production cycles, ads management, weekly reporting</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>Homepage VSL filming delays</strong> -&gt; use existing podcast clip (YouTube ID Xou04pTfMME) as Phase 1 placeholder; replace with custom 3-5 min VSL by end of Phase 1</li>
+<li><strong>Cohort fill rate slow on first cohort</strong> -&gt; open enrolment with charter pricing ($1,500 first cohort -&gt; $2,500 subsequent), waitlist before launch from existing email list + IG audience</li>
+<li><strong>MailerLite migration risk</strong> -&gt; migrate only if open rates underperform after Phase 2; otherwise keep current ESP and layer scorecard on top</li>
+<li><strong>Scorecard quiz over-segmentation</strong> -&gt; start with 3 tiers; expand to 5 only after 500 quiz completions confirms volume by tier</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1 - Homepage VSL live - bootcamp conversion lift 30-60% on first 30 days</li>
+<li>Phase 2 - 500+ scorecard completions - 8-12% IG-to-email conversion - first cohort filled to 10+ seats</li>
+<li>Phase 3 - 40+ short-form posts shipped - 6 podcast cuts published as YouTube long-form</li>
+<li>Phase 4 - Meta CPL under $25 - ROAS 3x by week 12</li>
+<li>Year-1 floor target - $80K-$240K incremental on top of existing 1:1 + bootcamp revenue</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-03 &middot; Built for @financially_thriving</div>
+  </footer>
+</article>
+
+</body>
+</html>
